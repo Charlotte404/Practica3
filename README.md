@@ -67,11 +67,11 @@
 
 ### **Sortida pel terminal**
 
-![IMATGE DEL TERMINAL SERIE](./P3A.png)
+<img width="1600" height="900" alt="P3A" src="https://github.com/user-attachments/assets/11bd51b4-f162-4f6f-8d45-e87917024b2c" />
 
 ### **Visualización de la conexión a la pagina web con un navegador**
 
-![IMATGE DE LA WEB](./Captura%20de%20pantalla%202026-03-24%20a%20las%2017.36.32.png)
+<img width="1680" height="1050" alt="Captura de pantalla 2026-03-24 a las 17 36 32" src="https://github.com/user-attachments/assets/b1c88242-e208-4f36-a810-036ff5aa0ce4" />
 
 ## Programa integrat al codi de HTML
 
